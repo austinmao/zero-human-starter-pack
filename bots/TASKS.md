@@ -1,78 +1,92 @@
-# Bootstrap task list: the 8 bots
+# Task list: the team, by role
+
+Bots are built by **role**, not one per task. A role bot owns one area and does the smaller jobs in it as skills. That keeps the team small and cuts bot-to-bot messages, which use up your allowance faster than anything else.
 
 The Orchestrator is your first bot (`prompts/00-paste-into-your-first-bot.md`). It creates the Factory. The Factory builds the rest, Code first, in this order. The same list is used again by the check-back prompt (`prompts/09-check-my-bots.md`).
 
-Raw file address for each bot: `https://raw.githubusercontent.com/austinmao/zero-human-starter-pack/main/bots/<folder>/INSTRUCTIONS.md`
+Raw file address for each folder: `https://raw.githubusercontent.com/austinmao/zero-human-starter-pack/main/bots/<folder>/INSTRUCTIONS.md` (and `SKILLS.md`).
+
+## Core team: 6 bots
 
 | # | Bot | Folder | Owns |
 |---|---|---|---|
-| 1 | Orchestrator | orchestrator | The default bot. Takes requests and hands them to the right bot. |
+| 1 | Orchestrator | orchestrator | The default bot. Takes requests, hands them to the right bot, keeps the one task list. |
 | 2 | Factory | factory | Builds and updates the other bots. |
-| 3 | Code | code | Files, scripts, installing tools, GitHub, the daily backup. |
-| 4 | Email | email | Reading, sorting and drafting email. |
-| 5 | Calendar | calendar | Reading calendars, finding time, drafting invites. |
-| 6 | Task | task | The one task list. |
-| 7 | Messaging | messaging | WhatsApp (wacli) and iMessage. Other chat apps are drafts only. |
-| 8 | Drive | drive | Files in Google Drive, Dropbox and similar. |
+| 3 | Code | code | Files, scripts, installing tools, GitHub, the backup. |
+| 4 | Communications | communications | Email, WhatsApp (wacli) and iMessage. Learns your voices. The only bot that sends. |
+| 5 | Calendar & Meetings | calendar-meetings | Calendars, finding time, invites, video meetings. The only bot that writes to the calendar. |
+| 6 | Files | files | Files in Google Drive, Dropbox and similar. |
+
+## Old names
+
+Older versions of this pack had one bot per task. Wherever you see an old name, read it as its role:
+
+| Old bot | Now |
+|---|---|
+| Email, Messaging | Communications |
+| Calendar, Meetings, Note taker | Calendar & Meetings |
+| Drive | Files |
+| Task | Orchestrator |
+| Marketing, Social, SEO, Analytics, Newsletter | Marketing |
+| Brand, Writing | Brand & Writing |
+| PR, Outreach | Outreach |
+| Presentation, Video | Media Studio |
+| Customer care, Client prep | Front Door |
+| Finance prep, Legal admin, HR, Records | Back Office |
+| Health, Workout | Health |
+| Journal, Learn | Journal & Learning |
+| Investment | Money |
+| Trip planner, Home errands, Selling | Concierge |
 
 ## Optional packs (prompt 14 only; the core setup ignores these)
 
-Three packs sit on top of the core 8. Nobody has to add them. Each is set up with `prompts/14-add-more-bots.md`, one pack at a time, the same way as the core 8. Same address pattern, same four jobs below.
+Three packs sit on top of the core team. Nobody has to add them. Each is set up with `prompts/14-add-more-bots.md`, one pack at a time. In the packs, each **folder is a building block**, not a bot: the Factory combines the folders in a row into one role bot. Each folder's procedures become a skill on that bot, and every approval, safety, privacy and disclaimer rule from every folder is kept word for word. Each bot's saved instructions stay under 12,000 characters.
 
-### Pack A: Growth
-| # | Bot | Folder | Owns |
+### Pack A: Growth (12 jobs, 5 bots)
+| # | Role bot | Folders it combines | Owns |
 |---|---|---|---|
-| A1 | Marketing | marketing | Campaign plans, competitor briefs, the monthly report. |
+| A1 | Marketing | marketing, social, seo, analytics, newsletter | Campaigns, the content calendar and posts, listings and reviews, the morning numbers digest, newsletter issues. |
 | A2 | Sales | sales | Call reminders, follow-up drafts, a simple pipeline log. |
-| A3 | Social | social | The content calendar, post drafts, forum listening. |
-| A4 | SEO | seo | Listings, directories, review replies, AI-answer checks. |
-| A5 | Analytics | analytics | The morning digest and reports. Read only. |
-| A6 | Brand | brand | Creating and keeping each brand: kit, voice, claims. |
-| A7 | Writing | writing | Longer drafts and edits. |
-| A8 | PR | pr | Media list, pitches, inbound press. |
-| A9 | Outreach | outreach | Podcast and speaking pitches. |
-| A10 | Presentation | presentation | Talks and decks, in stages. |
-| A11 | Video | video | Videos, in stages, with a spend cap. |
-| A12 | Newsletter | newsletter | Issue drafts and the pre-send checklist. |
+| A3 | Brand & Writing | brand, writing | Each brand's voice, facts and claims; longer drafts and edits. |
+| A4 | Outreach | pr, outreach | Media list, press pitches, podcast and speaking pitches. |
+| A5 | Media Studio | presentation, video | Talks and decks in stages, videos with a spend cap. |
 
-### Pack B: Operations
-| # | Bot | Folder | Owns |
+### Pack B: Operations (9 jobs, 3 bots plus one skill)
+| # | Role bot | Folders it combines | Owns |
 |---|---|---|---|
-| B1 | Customer care | customer-care | Answers from a help document, check-ins, weekly themes. |
-| B2 | Finance prep | finance-prep | Invoice checks, reconciling, cash-flow summary. Never moves money. |
-| B3 | Legal admin | legal-admin | Legal intake log, contract flags, deadline ledger. Not legal advice. |
-| B4 | HR | hr | Roster, job briefs, offers, onboarding, policies. |
-| B5 | Records | records | Where records live, who sees them, how long to keep them. |
-| B6 | Events | events | Events from idea to debrief. |
-| B7 | Meetings | meetings | Zoom, Meet or Teams meetings. |
-| B8 | Note taker | note-taker | Finding, tagging and routing meeting notes. Read only. |
-| B9 | Client prep | client-prep | A short brief before each call with an existing client. |
+| B1 | Front Door | customer-care, client-prep | Answers from a help document, a brief before each client call. |
+| B2 | Back Office | finance-prep, legal-admin, hr, records | Invoice checks and cash summary (never moves money), legal log and deadlines (not legal advice), HR, records. |
+| B3 | Events | events | Events from idea to debrief. |
+| B4 | (skill on Calendar & Meetings) | note-taker | Finding, tagging and routing meeting notes. Read only. No new bot. |
 
-### Pack C: Life (private tier)
+Video meetings are already part of the core Calendar & Meetings bot.
+
+### Pack C: Life (private tier; 9 jobs, 5 bots)
+| # | Role bot | Folders it combines | Owns |
+|---|---|---|---|
+| C1 | Health | health, workout | Appointments, doctor questions, a workout plan and log. No diagnosis, not medical advice. |
+| C2 | Journal & Learning | journal, learn | A private daily journal (not therapy) and one lesson a day. |
+| C3 | Money | investment | Learning about investing. No advice, no trades. |
+| C4 | Concierge | trip, home, selling | Planning trips (never books), groceries and renewals (stops before paying), selling or clearing out things. |
+| C5 | Friend | friend | Staying in touch with people I care about. |
+
 Every Life bot keeps its data in its own memory and its own `private/<folder>/` folder. Never GitHub, never the daily backup, never shared with another bot without asking. Each says a plain-language disclaimer the first time it runs.
 
-| # | Bot | Folder | Owns |
-|---|---|---|---|
-| C1 | Friend | friend | Staying in touch with people I care about. |
-| C2 | Journal | journal | A private daily journal. Not therapy. |
-| C3 | Workout | workout | A simple workout plan and log. Not medical advice. |
-| C4 | Learn | learn | One daily lesson for one skill. |
-| C5 | Selling | selling | Selling, donating or clearing out things. |
-| C6 | Investment | investment | Learning about investing. No advice, no trades. |
-| C7 | Health | health | Appointments, doctor questions, simple logs. No diagnosis. |
-| C8 | Home errands | home | Groceries (stops before paying), renewals, chores. |
-| C9 | Trip planner | trip | Comparing and planning trips. Never books. |
+## When a job gets its own bot
+
+A job gets its own bot only if it needs its own context, is shared with different people, has its own approvals or schedule, or clearly does worse as a skill. Everything else is a skill on the role bot that owns that area. Grow a bot by adding skills and reference files, not by adding bots.
 
 ## Who does what (one owner per area)
 
 - **Code is the only bot that writes code or changes GitHub.** Every other bot hands code and GitHub requests to Code, through the Orchestrator.
-- Email, Calendar, Task, Messaging and Drive each own one area. They do not write code and do not touch GitHub.
+- **Communications is the only bot that sends** email or messages. Other bots hand it drafts.
+- **Calendar & Meetings is the only bot that writes to the calendar.**
 - The Factory builds bots but saves their files through Code.
-- Email and Messaging each keep their own voice cards (one person, many people) and run the humanizer on every draft. Calendar runs the humanizer on invite text. The Factory gives new bots the same rule when they write text for people.
-- The Orchestrator hands work out. It does not do other bots' work.
-- **Growth (Pack A)** bots plan and draft. The Brand bot owns each brand's approved voice and facts. Analytics supplies the numbers. Nothing goes public, out or into a paid tool without my yes. Sending is Email or Messaging.
-- **Operations (Pack B)** bots prepare and check. They never move money, sign, file or delete. Legal admin reviews health, results and legal claims for the other bots.
-- **Life (Pack C)** bots keep their own data private (see above). Journal, Health, Investment, Friend and Workout are never saved to GitHub or the daily backup.
+- Communications keeps separate voice cards for email and for chats (one person, many people) and runs the humanizer on every draft. Calendar & Meetings runs the humanizer on invite text. The Factory gives new bots the same rule when they write text for people.
+- The Orchestrator hands work out in one message per job and keeps the task list. It does not do other bots' work.
+- **Growth (Pack A)** bots plan and draft. Brand & Writing owns each brand's approved voice and facts. Marketing supplies the numbers. Nothing goes public, out or into a paid tool without my yes. Sending is Communications.
+- **Operations (Pack B)** bots prepare and check. They never move money, sign, file or delete. Back Office reviews health, results and legal claims for the other bots.
+- **Life (Pack C)** bots keep their own data private (see above). They are never saved to GitHub or the daily backup.
 
 ## Status values
 
@@ -81,13 +95,13 @@ Every Life bot keeps its data in its own memory and its own `private/<folder>/` 
 ## The same four jobs for every bot
 
 1. **Fetch** the bot's `INSTRUCTIONS.md` from the address above.
-2. **Fill in** `[YOUR NAME]` and `[ORCHESTRATOR NAME]`. Change nothing else.
+2. **Fill in** `[YOUR NAME]` and `[ORCHESTRATOR NAME]`. For a pack role bot, combine its folders as above. Change nothing else.
 3. **Create** the bot in Grok Bot and paste the filled text into its instructions. Save.
 4. **Record** the status in your checklist. Do not paste the bot's text into the chat again.
 
 ## Order and limits
 
-- Fetch and fill in all of the bots in the set you are doing (the core 8, or one pack) first. This part can run in parallel (one sub-agent or one tab per bot) if your agent supports it.
+- Fetch and fill in all of the bots in the set you are doing (the core team, or one pack) first. This part can run in parallel (one sub-agent or one tab per bot) if your agent supports it.
 - Creating bots in Grok Bot happens **one at a time**, in the order above. Never in parallel on the same login.
 - Never ask for or type a password. Never click Buy, Subscribe, Upgrade, Send, Delete or Share.
 - Connecting accounts (email, calendar and so on) is yours to do after the bots exist. See `prompts/05-connect-more-accounts.md`. WhatsApp is `prompts/10-connect-whatsapp-wacli.md`.

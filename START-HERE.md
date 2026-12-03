@@ -16,7 +16,7 @@ Grok Bot is included in the Premium, Super and Ultra plans on The X Subscription
 There is no browser version. Download the app from x.ai/bot (Mac, Windows or Linux), choose **Sign in** and finish in your browser. The app opens a chat with your first bot, named "Grok Bot".
 
 ### 4. Name your bot and paste the prompt (30 min, mostly watching)
-Click your bot's name at the top of its chat and rename it (for example "Chief"). Then open `prompts/00-paste-into-your-first-bot.md` and paste the prompt into that chat. It asks your name, makes your bot the Orchestrator, and has it create the Factory. The Factory builds Code first, then Email, Calendar, Task, Messaging and Drive. It shows you one list and asks "OK to create all six?" once.
+Click your bot's name at the top of its chat and rename it (for example "Chief"). Then open `prompts/00-paste-into-your-first-bot.md` and paste the prompt into that chat. It asks your name, makes your bot the Orchestrator, and has it create the Factory. The Factory builds four role bots: Code first, then Communications (email and chats), Calendar & Meetings, and Files. It shows you one list and asks "OK to create all four?" once.
 
 ### 5. While it works: get the phone app
 Install Grok Bot from the App Store (iOS 18 or later) or Google Play (Android 9 or later). Sign in with the same account.
@@ -42,7 +42,7 @@ Your Orchestrator offers this last. Create a free account at github.com/signup, 
 5. **Save it.** `prompts/04-push-dump-to-github.md`. Only handoff notes and skills go to GitHub, never the raw exports.
 
 ## Part 3: Add more bots (optional, 20 minutes per pack)
-When the core 8 work, add more, one pack at a time: Growth (marketing, sales, social and more), Operations (customer care, finance prep, legal admin and more) and Life (friend, journal, workout, health and more). Paste `prompts/14-add-more-bots.md` into your Orchestrator and pick a pack. The Factory shows you the list and asks "OK to create all of them?" once. Life bots keep their data private and never back it up to GitHub.
+When the core team works, add more role bots, one pack at a time: Growth (marketing, sales, social and more), Operations (customer care, finance prep, legal admin and more) and Life (friend, journal, workout, health and more). Paste `prompts/14-add-more-bots.md` into your Orchestrator and pick a pack. The Factory shows you the list and asks "OK to create all of them?" once. Life bots keep their data private and never back it up to GitHub.
 
 ## If something goes wrong
 Paste the error message into Claude or ChatGPT together with the step you were on. Nothing in this pack is permanent, so you can always start a step again.

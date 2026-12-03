@@ -1,4 +1,4 @@
-# Drive: skills
+# Files: skills
 
 Names checked in https://github.com/anthropics/knowledge-work-plugins on 25 Nov 2026.
 
