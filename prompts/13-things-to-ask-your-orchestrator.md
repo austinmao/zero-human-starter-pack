@@ -3,7 +3,7 @@
 The last step is yours. Pick one line below, paste it into your Orchestrator's chat, and watch what it does. These are written the way a person talks. You do not need clever wording.
 
 What to watch for:
-- The Orchestrator says **which bot** it hands the job to (Email, Calendar, Messaging and so on).
+- The Orchestrator says **which bot** it hands the job to (Communications, Calendar & Meetings, Files and so on).
 - It reads first and **asks before it sends, deletes, unsubscribes or saves anything**.
 - After any request, you can ask: **Which bots did you use, and what did each one do?**
 
@@ -35,7 +35,7 @@ What to watch for:
 
 ## Good to know
 
-- Email, messaging, one person and a big group each get their own voice card. The Email and Messaging bots check every draft against the right card and run the humanizer on it, so it sounds like you and not like an AI.
+- Email, messaging, one person and a big group each get their own voice card. The Communications bot checks every draft against the right card and run the humanizer on it, so it sounds like you and not like an AI.
 - Your voice cards stay inside your bots. They never go to GitHub. Only the Code bot touches GitHub.
 - Anything that sends, deletes or unsubscribes needs your OK first. If a bot skips that, say "stop" and report it.
 - New bots from the Factory follow the same rules: one job each, ask before acting, no code unless it is the Code bot.

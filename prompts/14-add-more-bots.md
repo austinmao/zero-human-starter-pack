@@ -1,14 +1,14 @@
 # 14: Add more bots (optional packs)
 
-**Optional.** Do this after the core 8 are set up and working (prompt 00 and your Orchestrator's first run). It adds bots for more of your life and work, one pack at a time:
+**Optional.** Do this after the core team is set up and working (prompt 00 and your Orchestrator's first run). It adds **role bots** for more of your life and work, one pack at a time. Each role bot combines several jobs as skills, so the team stays small:
 
-- **Pack A, Growth (12 bots):** Marketing, Sales, Social, SEO, Analytics, Brand, Writing, PR, Outreach, Presentation, Video, Newsletter.
-- **Pack B, Operations (9 bots):** Customer care, Finance prep, Legal admin, HR, Records, Events, Meetings, Note taker, Client prep.
-- **Pack C, Life (9 bots):** Friend, Journal, Workout, Learn, Selling, Investment, Health, Home errands, Trip planner.
+- **Pack A, Growth (5 bots):** Marketing (with social, SEO, analytics and newsletter), Sales, Brand & Writing, Outreach (with PR), Media Studio (presentations and video).
+- **Pack B, Operations (3 bots):** Front Door (customer care and client prep), Back Office (finance prep, legal admin, HR, records), Events. Note taking becomes a skill of Calendar & Meetings.
+- **Pack C, Life (5 bots):** Health (with workouts), Journal & Learning, Money, Concierge (trips, home errands, selling), Friend.
 
-Add only the packs you will use. The core 8 plus all three packs is 38 bots. Grok Bot may limit how many bots one account can have (a third party reports 50, which xAI has not confirmed). If it refuses, the Factory stops and tells you.
+Add only the packs you will use. The core 6 plus all three packs is 19 bots, instead of 36 with one bot per job. Grok Bot may limit how many bots one account can have (a third party reports 50, which xAI has not confirmed). If it refuses, the Factory stops and tells you.
 
-**Pack C is private.** Those bots keep what they know in their own memory and in a `private/` folder on the shared computer. It is never saved to GitHub and never in the daily backup. Because every bot shares one computer, this is a rule the bots follow, not a lock. Journal, Health and Investment (and Friend and Workout) also say a plain-language disclaimer the first time they run: they are not therapy, medical advice or financial advice.
+**Pack C is private.** Those bots keep what they know in their own memory and in a `private/` folder on the shared computer. It is never saved to GitHub and never in the daily backup. Because every bot shares one computer, this is a rule the bots follow, not a lock. Health, Journal & Learning and Money (and Friend) also say a plain-language disclaimer the first time they run: they are not therapy, medical advice or financial advice.
 
 Open your Orchestrator's chat in Grok Bot and paste the prompt below. There is no browser agent. Your Orchestrator hands the building to the Factory.
 
@@ -25,15 +25,15 @@ Rules:
 - Keep replies short. Show the checklist after every change.
 
 Step 1. Read https://raw.githubusercontent.com/austinmao/zero-human-starter-pack/main/bots/TASKS.md
-Under "Optional packs", copy the table for my pack as your checklist.
+Under "Optional packs", copy the table for my pack as your checklist. Each row is one role bot and lists the folders it combines.
 
-Step 2 (Pack C only). The Code bot needs a newer rule before any private bot exists. Ask the Factory to read https://raw.githubusercontent.com/austinmao/zero-human-starter-pack/main/bots/code/INSTRUCTIONS.md, fill in my name and your name, and tell me in one line what is new compared with the Code bot's current rules (it now never backs up private folders). Ask me: "OK to update the Code bot?" and wait. After my OK, the Factory sends the Code bot the new text and asks it to remember it as its lasting rules, replacing the old. Touch no other existing bot.
+Step 2 (Pack C only). The Code bot needs a newer rule before any private bot exists. Ask the Factory to read https://raw.githubusercontent.com/austinmao/zero-human-starter-pack/main/bots/code/INSTRUCTIONS.md, fill in my name and your name, and tell me in one line what is new compared with the Code bot's current rules (it never backs up private folders or the notes of any Life bot). Ask me: "OK to update the Code bot?" and wait. After my OK, the Factory sends the Code bot the new text and asks it to remember it as its lasting rules, replacing the old. Touch no other existing bot.
 
-Step 3. Ask the Factory to prepare every bot in the pack: for each, fetch its INSTRUCTIONS.md from the address pattern in TASKS.md, fill in my name and your name, and change nothing else. The Factory shows me one table: bot, first line of its text, any placeholder left. Then ask me: "OK to create all of them?" and wait.
+Step 3. Ask the Factory to prepare every role bot in the pack: for each, fetch the INSTRUCTIONS.md and SKILLS.md of every folder in its row, fill in my name and your name, and write one text: who it is, what it owns, every approval, safety, privacy and disclaimer rule from every folder kept word for word (shared rules written once), and each folder's procedures as a skill on that bot. Old bot names become role names (see "Old names" in TASKS.md). Keep each text under 12,000 characters. A row marked "skill on Calendar & Meetings" adds a skill to that existing bot, no new bot. The Factory shows me one table: role bot, folders it combines, characters, any placeholder left, any rule it could not fit. Then ask me: "OK to create all of them?" and wait.
 
-Step 4. After my OK, the Factory creates the bots one at a time, in the order in the table, never in parallel. For each: create it, send it its filled-in text as its first message, ask it to remember it as its lasting job and rules, mark it "created". If one fails, mark it "failed", say why in one line, and carry on. If Grok Bot refuses to create more bots, stop, tell me how many exist, and ask me what to do.
+Step 4. After my OK, the Factory adds any skills meant for existing bots, then creates the role bots one at a time, in the order in the table, never in parallel. For each: create it, send it its filled-in text as its first message, ask it to remember it as its lasting job and rules, mark it "created". If one fails, mark it "failed", say why in one line, and carry on. If Grok Bot refuses to create more bots, stop, tell me how many exist, and ask me what to do.
 
 Step 5. Show me the final checklist. Then run Phase 6 of https://raw.githubusercontent.com/austinmao/zero-human-starter-pack/main/bots/SETUP.md for this pack.
 ```
 
-What a good result looks like: every bot in the pack shows "created", and your Orchestrator asks which connections you want (Phase 6 in `bots/SETUP.md`). For an independent check, run `prompts/09-check-my-bots.md` in a new chat. It needs a browser agent, so skip it if you do not use one.
+What a good result looks like: every role bot in the pack shows "created", and your Orchestrator asks which connections you want (Phase 6 in `bots/SETUP.md`). For an independent check, run `prompts/09-check-my-bots.md` in a new chat. It needs a browser agent, so skip it if you do not use one.

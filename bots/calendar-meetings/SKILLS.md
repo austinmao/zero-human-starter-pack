@@ -1,4 +1,4 @@
-# Calendar: skills
+# Calendar & Meetings: skills
 
 Names checked in https://github.com/anthropics/knowledge-work-plugins and https://github.com/blader/humanizer on 25 Nov 2026.
 
@@ -8,4 +8,4 @@ Names checked in https://github.com/anthropics/knowledge-work-plugins and https:
 | `sales/schedule-meeting` | knowledge-work-plugins | Finds a time and drafts the invite. |
 | `productivity/memory-management` | knowledge-work-plugins | Remembers your meeting preferences, such as no calls before 9am. |
 
-Connector note: you connect each calendar yourself in your platform's settings. See `prompts/05-connect-more-accounts.md`.
+Connector note: you connect each calendar and meeting account yourself in your platform's settings. See `prompts/05-connect-more-accounts.md`. If your platform cannot install a skill, the rules in `INSTRUCTIONS.md` still apply.

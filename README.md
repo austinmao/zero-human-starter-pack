@@ -8,18 +8,18 @@ You do not need to be technical. If you have used ChatGPT or Claude, you can do 
 
 | Bot | Job |
 |---|---|
-| Orchestrator | The default bot. Takes your request and hands it to the right bot. |
+| Orchestrator | The default bot. Takes your request, hands it to the right bot, keeps your one task list. |
 | Factory | Builds and updates the other bots from the files in this pack. |
 | Code | Writes and fixes files and small scripts. Saves your work to GitHub. |
-| Email | Reads, sorts and drafts email. Never sends without your OK. |
-| Calendar | Reads your calendars, finds time, drafts invites. |
-| Task | Keeps one clear list of what needs doing. |
-| Messaging | Reads and drafts messages in your chat apps. |
-| Drive | Finds and organises files in Google Drive, Dropbox and similar. |
+| Communications | Email, WhatsApp and iMessage. Learns how you write, drafts in your voice, and is the only bot that sends, always after your OK. |
+| Calendar & Meetings | Reads your calendars, finds time, drafts invites, sets up video meetings. |
+| Files | Finds and organises files in Google Drive, Dropbox and similar. |
+
+Bots are built **by role, not one per task**. Smaller jobs become skills on the bot that owns that area. Fewer bots means fewer bot-to-bot messages, which use up your allowance faster than anything else. Each bot's saved instructions stay under 12,000 characters, with longer procedures as skills.
 
 Every bot can be connected to **more than one account** (for example, two Google calendars).
 
-**Optional packs (Part 3).** When the core 8 work, add more bots one pack at a time with `prompts/14-add-more-bots.md`: Growth (12 bots), Operations (9) and Life (9). Life bots keep their data private and out of the GitHub backup.
+**Optional packs (Part 3).** When the core team works, add more role bots one pack at a time with `prompts/14-add-more-bots.md`: Growth (5 bots covering 12 jobs), Operations (3 bots covering 9 jobs) and Life (5 bots covering 9 jobs). Life bots keep their data private and out of the GitHub backup.
 
 ## Quick start
 
@@ -30,7 +30,7 @@ Every bot can be connected to **more than one account** (for example, two Google
 
 ## What is in this pack
 
-- `bots/<name>/INSTRUCTIONS.md`: the text you paste into each bot.
+- `bots/<name>/INSTRUCTIONS.md`: the text for each core bot, and the building blocks the Factory combines into pack role bots (`bots/TASKS.md` lists which).
 - `bots/<name>/SKILLS.md`: skills worth adding to each bot, with links.
 - `prompts/`: step-by-step prompts, from setup to moving your old ChatGPT and Claude knowledge across.
 - `knowledge/`: where your own notes go, in your private copy only (Part 2). `knowledge/HOW-TO-EXPORT.md` explains how to get your work out of Claude and ChatGPT.
