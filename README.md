@@ -21,6 +21,10 @@ Every bot can be connected to **more than one account** (for example, two Google
 
 **Optional packs (Part 3).** When the core team works, add more role bots one pack at a time with `prompts/14-add-more-bots.md`: Growth (5 bots covering 12 jobs), Operations (3 bots covering 9 jobs) and Life (5 bots covering 9 jobs). Life bots keep their data private and out of the GitHub backup.
 
+## Templates (recommended)
+
+The bots now come as **template links**: finished bots with their skills and routines included. If you were given links, follow `prompts/15-add-bots-from-templates.md` instead of the quick start below. If your Factory already built bots that are missing skills or routines, part B of that prompt fixes them. Sources: `templates/`.
+
 ## Quick start
 
 1. Sign up for Grok, pay for a plan that includes Grok Bot, and install the desktop app (x.ai/bot).
@@ -32,6 +36,7 @@ Every bot can be connected to **more than one account** (for example, two Google
 
 - `bots/<name>/INSTRUCTIONS.md`: the text for each core bot, and the building blocks the Factory combines into pack role bots (`bots/TASKS.md` lists which).
 - `bots/<name>/SKILLS.md`: skills worth adding to each bot, with links.
+- `templates/`: the source of each template bot (instructions, skills, routines). See `templates/README.md`.
 - `prompts/`: step-by-step prompts, from setup to moving your old ChatGPT and Claude knowledge across.
 - `knowledge/`: where your own notes go, in your private copy only (Part 2). `knowledge/HOW-TO-EXPORT.md` explains how to get your work out of Claude and ChatGPT.
 
