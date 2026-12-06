@@ -16,7 +16,7 @@ Your platform has a connections or integrations area. Connect one account at a t
 
 Some platforms connect only one Google account directly. If yours does, ask it how to add more (for example, through a connector service that supports account names). If it cannot, connect the extra accounts in a second profile or browser and tell the bot which is which.
 
-## Step 3: tell the Orchestrator
+## Step 3: tell the Chief of Staff
 
 ```
 I have connected these accounts. Update the "My accounts" table and pass the right ones to each bot.

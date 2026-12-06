@@ -8,9 +8,9 @@ You do not need to be technical. If you have used ChatGPT or Claude, you can do 
 
 | Bot | Job |
 |---|---|
-| Orchestrator | The default bot. Takes your request, hands it to the right bot, keeps your one task list. |
-| Factory | Builds and updates the other bots from the files in this pack. |
-| Code | Writes and fixes files and small scripts. Saves your work to GitHub. |
+| Chief of Staff | Your first hire and the one bot you talk to. Runs setup, hands each request to the right bot, keeps your task list and your dashboard. |
+| Factory | Builds, updates and checks the other bots from the files in this pack. You never pick skills. |
+| Code | Writes and fixes files and small scripts, installs tools, backs your team up to GitHub (Part B). |
 | Communications | Email, WhatsApp and iMessage. Learns how you write, drafts in your voice, and is the only bot that sends, always after your OK. |
 | Calendar & Meetings | Reads your calendars, finds time, drafts invites, sets up video meetings. |
 | Files | Finds and organises files in Google Drive, Dropbox and similar. |
@@ -19,21 +19,24 @@ Bots are built **by role, not one per task**. Smaller jobs become skills on the 
 
 Every bot can be connected to **more than one account** (for example, two Google calendars).
 
-**Optional packs (Part 3).** When the core team works, add more role bots one pack at a time with `prompts/14-add-more-bots.md`: Growth (5 bots covering 12 jobs), Operations (3 bots covering 9 jobs) and Life (5 bots covering 9 jobs). Life bots keep their data private and out of the GitHub backup.
+**Two parts.** Part A (steps A1 to A8) builds the core team and gets quick wins: inboxes sorted, the week laid out, files mapped, voice notes turned into tasks. Part B (B1 to B6) backs the team up to GitHub and, only if you want, adds optional packs: Growth (5 bots covering 12 jobs), Operations (3 bots covering 9 jobs) and Life (5 bots covering 9 jobs). Life bots keep their data private and out of the GitHub backup.
 
 ## Quick start
 
 1. Sign up for Grok, pay for a plan that includes Grok Bot, and install the desktop app (x.ai/bot).
-2. Open `START-HERE.md` (or the interactive guide) and follow Part 1.
-3. Paste `prompts/00-paste-into-your-first-bot.md` into your first bot. It becomes your Orchestrator and builds the rest.
-4. At the end, connect GitHub for a daily backup. Optional Part 2 moves your old Claude and ChatGPT work across. Optional Part 3 adds more bots.
+2. Paste `prompts/00-paste-into-your-first-bot.md` into your first bot. It becomes your Chief of Staff and runs the rest on its own, step by step, with a dashboard after each step. You only sign in, scan a QR code and say yes before anything is sent.
+3. When Part A is done, say "start part b" to back up your team and add more bots. `START-HERE.md` has the whole walk-through.
 
 ## What is in this pack
 
 - `bots/<name>/INSTRUCTIONS.md`: the text for each core bot, and the building blocks the Factory combines into pack role bots (`bots/TASKS.md` lists which).
-- `bots/<name>/SKILLS.md`: skills worth adding to each bot, with links.
-- `prompts/`: step-by-step prompts, from setup to moving your old ChatGPT and Claude knowledge across.
-- `knowledge/`: where your own notes go, in your private copy only (Part 2). `knowledge/HOW-TO-EXPORT.md` explains how to get your work out of Claude and ChatGPT.
+- `bots/<name>/SKILLS.md`: the pack skills each bot always gets, and outside skills worth adding, with links.
+- `runbooks/`: the setup steps the Chief of Staff runs: Part A (A1 to A8) and Part B (B1 to B6), with the rules for running on its own and never stalling (`runbooks/README.md`).
+- `skills/`: the pack's own skills (plain talk, connecting services, the dashboard, ideas, team check-up and more), `skills/CATALOG.md` (which bot loads which) and `skills/SOURCES.md`.
+- `dashboard/`: the pre-built progress dashboard. Bots fill in its data and never change its design (`dashboard/DESIGN.md`).
+- `prompts/`: prompts for doing a step by hand, and for moving your old ChatGPT and Claude knowledge across.
+- `knowledge/`: where your own notes go, in your private copy only (step B2).
+- `CHANGELOG.md`: what changed, one line per change. `knowledge/HOW-TO-EXPORT.md` explains how to get your work out of Claude and ChatGPT.
 
 ## Safety rules built into every bot
 
