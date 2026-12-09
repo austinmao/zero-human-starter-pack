@@ -2,20 +2,22 @@
 
 Bots are built by **role**, not one per task. A role bot owns one area and does the smaller jobs in it as skills. That keeps the team small and cuts bot-to-bot messages, which use up your allowance faster than anything else.
 
-The Orchestrator is your first bot (`prompts/00-paste-into-your-first-bot.md`). It creates the Factory. The Factory builds the rest, Code first, in this order. The same list is used again by the check-back prompt (`prompts/09-check-my-bots.md`).
+The Chief of Staff is your first bot (`prompts/00-paste-into-your-first-bot.md`). It creates the Factory. The Factory builds the rest in this order, following the setup steps in `runbooks/README.md`: Part A builds the first five, Part B adds Code (or step A6, if you want WhatsApp) and the optional packs. The same list is used by skill team-audit and the check-back prompt (`prompts/09-check-my-bots.md`). Which skills each bot loads: `skills/CATALOG.md`.
 
 Raw file address for each folder: `https://raw.githubusercontent.com/austinmao/zero-human-starter-pack/main/bots/<folder>/INSTRUCTIONS.md` (and `SKILLS.md`).
 
 ## Core team: 6 bots
 
-| # | Bot | Folder | Owns |
-|---|---|---|---|
-| 1 | Orchestrator | orchestrator | The default bot. Takes requests, hands them to the right bot, keeps the one task list. |
-| 2 | Factory | factory | Builds and updates the other bots. |
-| 3 | Code | code | Files, scripts, installing tools, GitHub, the backup. |
-| 4 | Communications | communications | Email, WhatsApp (wacli) and iMessage. Learns your voices. The only bot that sends. |
-| 5 | Calendar & Meetings | calendar-meetings | Calendars, finding time, invites, video meetings. The only bot that writes to the calendar. |
-| 6 | Files | files | Files in Google Drive, Dropbox and similar. |
+Bots may carry a personal name with the role in brackets, such as "Jack (Calendar)".
+
+| # | Step | Bot | Folder | Owns |
+|---|---|---|---|---|
+| 1 | A1 | Chief of Staff | chief-of-staff | The default bot. Takes requests, hands them to the right bot, keeps the one task list and the dashboard, runs setup. |
+| 2 | A2 | Factory | factory | Builds, updates and checks (team-audit) the other bots. |
+| 3 | A3 | Communications | communications | Email, WhatsApp (wacli) and iMessage. Learns your voices. The only bot that sends. |
+| 4 | A4 | Calendar & Meetings | calendar-meetings | Calendars, finding time, invites, video meetings. The only bot that writes to the calendar. |
+| 5 | A5 | Files | files | Files in Google Drive, Dropbox and similar. |
+| 6 | A6 or B1 | Code | code | Files, scripts, installing tools, GitHub, the backup. |
 
 ## Old names
 
@@ -26,7 +28,8 @@ Older versions of this pack had one bot per task. Wherever you see an old name, 
 | Email, Messaging | Communications |
 | Calendar, Meetings, Note taker | Calendar & Meetings |
 | Drive | Files |
-| Task | Orchestrator |
+| Task | Chief of Staff |
+| Orchestrator | Chief of Staff |
 | Marketing, Social, SEO, Analytics, Newsletter | Marketing |
 | Brand, Writing | Brand & Writing |
 | PR, Outreach | Outreach |
@@ -38,7 +41,7 @@ Older versions of this pack had one bot per task. Wherever you see an old name, 
 | Investment | Money |
 | Trip planner, Home errands, Selling | Concierge |
 
-## Optional packs (prompt 14 only; the core setup ignores these)
+## Optional packs (Part B, steps B3 to B5; or prompt 14)
 
 Three packs sit on top of the core team. Nobody has to add them. Each is set up with `prompts/14-add-more-bots.md`, one pack at a time. In the packs, each **folder is a building block**, not a bot: the Factory combines the folders in a row into one role bot. Each folder's procedures become a skill on that bot, and every approval, safety, privacy and disclaimer rule from every folder is kept word for word. Each bot's saved instructions stay under 12,000 characters.
 
@@ -78,12 +81,12 @@ A job gets its own bot only if it needs its own context, is shared with differen
 
 ## Who does what (one owner per area)
 
-- **Code is the only bot that writes code or changes GitHub.** Every other bot hands code and GitHub requests to Code, through the Orchestrator.
+- **Code is the only bot that writes code or changes GitHub.** Every other bot hands code and GitHub requests to Code, through the Chief of Staff.
 - **Communications is the only bot that sends** email or messages. Other bots hand it drafts.
 - **Calendar & Meetings is the only bot that writes to the calendar.**
 - The Factory builds bots but saves their files through Code.
 - Communications keeps separate voice cards for email and for chats (one person, many people) and runs the humanizer on every draft. Calendar & Meetings runs the humanizer on invite text. The Factory gives new bots the same rule when they write text for people.
-- The Orchestrator hands work out in one message per job and keeps the task list. It does not do other bots' work.
+- The Chief of Staff hands work out in one message per job and keeps the task list. It does not do other bots' work.
 - **Growth (Pack A)** bots plan and draft. Brand & Writing owns each brand's approved voice and facts. Marketing supplies the numbers. Nothing goes public, out or into a paid tool without my yes. Sending is Communications.
 - **Operations (Pack B)** bots prepare and check. They never move money, sign, file or delete. Back Office reviews health, results and legal claims for the other bots.
 - **Life (Pack C)** bots keep their own data private (see above). They are never saved to GitHub or the daily backup.
@@ -95,7 +98,7 @@ A job gets its own bot only if it needs its own context, is shared with differen
 ## The same four jobs for every bot
 
 1. **Fetch** the bot's `INSTRUCTIONS.md` from the address above.
-2. **Fill in** `[YOUR NAME]` and `[ORCHESTRATOR NAME]`. For a pack role bot, combine its folders as above. Change nothing else.
+2. **Fill in** `[YOUR NAME]` and `[CHIEF OF STAFF NAME]`. For a pack role bot, combine its folders as above. Change nothing else.
 3. **Create** the bot in Grok Bot and paste the filled text into its instructions. Save.
 4. **Record** the status in your checklist. Do not paste the bot's text into the chat again.
 
@@ -106,4 +109,4 @@ A job gets its own bot only if it needs its own context, is shared with differen
 - Never ask for or type a password. Never click Buy, Subscribe, Upgrade, Send, Delete or Share.
 - Connecting accounts (email, calendar and so on) is yours to do after the bots exist. See `prompts/05-connect-more-accounts.md`. WhatsApp is `prompts/10-connect-whatsapp-wacli.md`.
 - After connecting, run the **read-only test**: `prompts/11-read-only-connection-test.md`. It sends, creates and deletes nothing.
-- Then set up the **daily backup**: `prompts/12-set-up-daily-backup.md`. The Code bot does the backup. The Orchestrator checks it each morning.
+- Then set up the **daily backup** (step B1, `prompts/12-set-up-daily-backup.md`). The Code bot does the backup. The Chief of Staff checks it each morning.

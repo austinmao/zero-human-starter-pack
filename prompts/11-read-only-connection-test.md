@@ -1,10 +1,10 @@
 # 11: Read-only test of every connection
 
-**Normally you do not paste this.** The Orchestrator runs it for you during first-run setup (`bots/SETUP.md`). It is here so you can re-run it by hand.
+**Normally you do not paste this.** The Chief of Staff runs it for you during setup, right after each connection (skill connect-it, steps A3 to A6). It is here so you can re-run it by hand.
 
 Run this after you connect accounts (step 5 of the guide), and again any time you add one. It only reads. It sends, creates, edits and deletes **nothing**, so it is safe to run on live accounts.
 
-Paste it to the Orchestrator.
+Paste it to the Chief of Staff.
 
 ```
 Run a read-only test of every connection I have made. You are only looking.
