@@ -1,12 +1,14 @@
-# Step A8: Check, switch on, celebrate
+# Step A8: Check, agree the house rules, switch on, celebrate
 
-Goal: every Part A bot matches the pack, the owner chooses which daily helpers to switch on, and they see what they have. About 10 minutes.
+Goal: every Part A bot matches the pack, the owner has approved the team's house rules in plain words, chosen which daily helpers to switch on, and sees what they have. About 15 minutes.
 
 A8a. Ask the Factory to run team-audit on every bot (batches of at most 5) and fix what it can. Put its table on the dashboard; give the owner one plain line for anything still open.
-A8b. Run "What's on my plate this week?" across every connected account, read only, as the proof that the team works together.
-A8c. Daily helpers. Show one list of the helpers each bot offers (morning brief, inbox sort, evening calendar check, Monday ideas, plus any the owner said yes to from new-bot-ideas), with the time each runs. One yes switches on the ones they pick. Default suggestion: morning brief and inbox sort.
-A8d. Switch off "Setup keep-going".
-A8e. Celebrate in two lines: the wins from the dashboard (emails sorted, week laid out, drafts ready), and how much of their time it took.
-A8f. Tell them once how to use the team: "Talk to me, or to any bot directly by typing @ and its name. Talking to me is best, because I keep the whole picture." Then offer Part B in two lines: back up the team (strongly recommended, about 15 minutes), then add more bots when they want them. Say "start part b" any time.
+A8b. Run "What's on my plate this week?" across every connected account, read only, as the proof that the team works together. If the A4f practice run never happened, offer it once more here; never wait for it.
+A8c. Your house rules. Show the team's rules in plain words, on one screen, as "your house rules": what the team may do on its own (read, sort, draft, plan, remind), and what always needs the owner's yes (anything sent, published, deleted, booked, paid, shared or moved between accounts). Include the one-writer-per-system line from the map of jobs and their protected time. Ask what to change, apply their changes, and save the result as "Procedures/HOUSE-RULES.md" in the digital brain; tell every bot. The safety rules in `runbooks/README.md` ("Rules that never change") stay in force whatever they change, and say so in one line if a change would touch one.
+A8d. Personality and voices (optional, one ask, default kept). Offer a short menu of personalities for you, with one marked (recommended): "Calm and brief (recommended)", "Warm and encouraging", "Direct and challenging", "Playful", or describe your own. A personality sets only how a bot talks to the owner. It never changes how bots draft in the owner's own voice, and never overrides a rule. Save it in your personality backup file. Tell them once that each bot can change its own spoken voice if they ask it in that bot's own chat.
+A8e. Daily helpers. Show one list of the helpers each bot offers (morning brief, inbox sort, evening calendar check, Monday ideas, plus any the owner said yes to from new-bot-ideas), with the time each runs. One yes switches on the ones they pick. Default suggestion: morning brief and inbox sort. ("Team backup files" on Files is already on from A5.)
+A8f. Switch off "Setup keep-going".
+A8g. Celebrate in two lines: the wins from the dashboard (emails sorted, week laid out, drafts ready, files mapped), and how much of their time it took.
+A8h. Tell them once how to use the team: "Talk to me, or to any bot directly by typing @ and its name. Talking to me is best, because I keep the whole picture." Then, only if they said yes to Part B in A1g, offer it in two lines: back up the team to GitHub with full history (strongly recommended, about 15 minutes), then add more bots when they want them. Say "start part b" any time. If they said no, stop here and thank them.
 
-Done when: the audit is clean, helpers are chosen, keep-going is off.
+Done when: the audit is clean, house rules are saved, helpers are chosen, keep-going is off.

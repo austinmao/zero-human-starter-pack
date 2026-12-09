@@ -1,0 +1,188 @@
+{
+ "steps": [
+  {
+   "part": "A",
+   "id": "A1",
+   "title": "Meet your Chief of Staff",
+   "you_get": "Your Chief of Staff learns your business, sets how much help you want, maps the jobs in your business and shows your dashboard.",
+   "needs_you": "15 min",
+   "minutes": 15,
+   "file": "runbooks/part-a/A1-meet-your-chief-of-staff.md",
+   "accounts": []
+  },
+  {
+   "part": "A",
+   "id": "A2",
+   "title": "Your bot builder",
+   "you_get": "The Factory, which builds and checks every other bot, and reviews any bots you already have.",
+   "needs_you": "1 click",
+   "minutes": 5,
+   "file": "runbooks/part-a/A2-factory.md",
+   "accounts": []
+  },
+  {
+   "part": "A",
+   "id": "A3",
+   "title": "Your email",
+   "you_get": "Every inbox connected and sorted: what needs you, what can go, drafts in your voice.",
+   "needs_you": "email sign-ins",
+   "minutes": 20,
+   "file": "runbooks/part-a/A3-email.md",
+   "accounts": [
+    "email"
+   ]
+  },
+  {
+   "part": "A",
+   "id": "A4",
+   "title": "Your calendar",
+   "you_get": "Your week laid out, clashes found, focus time suggested, and an optional practice run.",
+   "needs_you": "calendar sign-ins",
+   "minutes": 10,
+   "file": "runbooks/part-a/A4-calendar.md",
+   "accounts": [
+    "calendar"
+   ]
+  },
+  {
+   "part": "A",
+   "id": "A5",
+   "title": "Your files and digital brain",
+   "you_get": "One home for your information, files mapped, a tidy plan, and your team's backup files.",
+   "needs_you": "drive sign-in",
+   "minutes": 15,
+   "file": "runbooks/part-a/A5-files.md",
+   "accounts": [
+    "drive"
+   ]
+  },
+  {
+   "part": "A",
+   "id": "A6",
+   "title": "Your messages (optional)",
+   "you_get": "WhatsApp and iMessage drafts in your voice.",
+   "needs_you": "phone scan",
+   "minutes": 10,
+   "file": "runbooks/part-a/A6-messages.md",
+   "accounts": [
+    "whatsapp"
+   ]
+  },
+  {
+   "part": "A",
+   "id": "A7",
+   "title": "Voice notes to tasks",
+   "you_get": "Talk, and it becomes tasks and drafts.",
+   "needs_you": "none",
+   "minutes": 5,
+   "file": "runbooks/part-a/A7-voice-notes.md",
+   "accounts": [
+    "recorder"
+   ]
+  },
+  {
+   "part": "A",
+   "id": "A8",
+   "title": "Check, house rules, celebrate",
+   "you_get": "Everything checked, your house rules agreed, daily helpers on.",
+   "needs_you": "10 min",
+   "minutes": 15,
+   "file": "runbooks/part-a/A8-checkpoint.md",
+   "accounts": []
+  },
+  {
+   "part": "B",
+   "id": "B1",
+   "title": "Back up your team",
+   "you_get": "A versioned copy of every bot on GitHub, every night.",
+   "needs_you": "GitHub sign-up",
+   "minutes": 15,
+   "file": "runbooks/part-b/B1-backup.md",
+   "accounts": [
+    "github"
+   ]
+  },
+  {
+   "part": "B",
+   "id": "B2",
+   "title": "Bring your AI work",
+   "you_get": "Old Claude and ChatGPT projects turned into notes the team reads (optional).",
+   "needs_you": "exports",
+   "minutes": 15,
+   "file": "runbooks/part-b/B2-bring-your-ai-work.md",
+   "accounts": []
+  },
+  {
+   "part": "B",
+   "id": "B3",
+   "title": "Growth pack",
+   "you_get": "Marketing, Sales, Brand & Writing, Outreach, Media Studio (optional).",
+   "needs_you": "yes per pack",
+   "minutes": 20,
+   "file": "runbooks/part-b/B3-growth-pack.md",
+   "accounts": []
+  },
+  {
+   "part": "B",
+   "id": "B4",
+   "title": "Operations pack",
+   "you_get": "Front Door, Back Office, Events (optional).",
+   "needs_you": "yes per pack",
+   "minutes": 15,
+   "file": "runbooks/part-b/B4-operations-pack.md",
+   "accounts": []
+  },
+  {
+   "part": "B",
+   "id": "B5",
+   "title": "Life pack",
+   "you_get": "Private helpers: Health, Journal & Learning, Money, Concierge, Friend (optional).",
+   "needs_you": "yes per pack",
+   "minutes": 15,
+   "file": "runbooks/part-b/B5-life-pack.md",
+   "accounts": []
+  },
+  {
+   "part": "B",
+   "id": "B6",
+   "title": "Checkpoint",
+   "you_get": "Everything checked, new helpers on, celebration.",
+   "needs_you": "10 min",
+   "minutes": 10,
+   "file": "runbooks/part-b/B6-checkpoint.md",
+   "accounts": []
+  }
+ ],
+ "accounts": {
+  "email": {
+   "what": "Every email account you use for work",
+   "first_needed": "A3",
+   "signup": ""
+  },
+  "calendar": {
+   "what": "Every calendar you use: work, personal, family",
+   "first_needed": "A4",
+   "signup": ""
+  },
+  "drive": {
+   "what": "Your file storage: Google Drive (recommended) or Dropbox",
+   "first_needed": "A5",
+   "signup": ""
+  },
+  "whatsapp": {
+   "what": "Your phone with WhatsApp, if you use it for work (optional)",
+   "first_needed": "A6",
+   "signup": ""
+  },
+  "recorder": {
+   "what": "Your call recorder, if you use one: Otter, Fireflies, Zoom (optional)",
+   "first_needed": "A7",
+   "signup": ""
+  },
+  "github": {
+   "what": "A free GitHub account",
+   "first_needed": "B1",
+   "signup": "https://github.com/signup"
+  }
+ }
+}

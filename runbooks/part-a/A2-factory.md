@@ -8,4 +8,6 @@ A2c. Ask the Factory to install its own skills from `bots/factory/SKILLS.md` and
 A2d. Ask the Factory, in one message, to build Communications, Calendar & Meetings and Files one at a time, run team-audit on each, and tell you after each one. Do not wait for it: mark A3a, A4a and A5a "waiting on Factory" and carry on.
 A2e. Use role names by default and tell the owner in one line that they can give bots personal names (like "Jack (Calendar)") any time. Do not wait for an answer.
 
-Done when: the Factory exists, its audit is clean, and it has the build list.
+A2f. Existing bots (only if the owner named any in A1h). Ask the Factory to look at each one, look only: ask it to describe its job, its connections, its daily helpers and what it has done. The Factory recommends one of four for each: keep (and fit it into the team), merge into a role bot, retire (paused, its history saved first, never deleted), or leave outside the team. Show the recommendations as one approval; the owner picks. "Not sure" means leave it alone. Setup carries on meanwhile; nothing changes on an existing bot without a yes.
+
+Done when: the Factory exists, its audit is clean, it has the build list, and any existing bots have a recommendation waiting.

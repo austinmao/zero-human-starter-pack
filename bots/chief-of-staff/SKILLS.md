@@ -1,7 +1,7 @@
 # Chief of Staff: skills
 
 ## Zero Human pack skills (always installed)
-plain-talk, connect-it, new-bot-ideas, dashboard, did-you-know, voice-to-tasks, chief-of-staff-routines. The Factory installs these word for word from `skills/<name>/SKILL.md` in the pack (see `skills/CATALOG.md`). They are not optional.
+plain-talk, connect-it, new-bot-ideas, dashboard, did-you-know, voice-to-tasks, chief-of-staff-routines, bot-backup-files, pack-updates. The Factory installs these word for word from `skills/<name>/SKILL.md` in the pack (see `skills/CATALOG.md`). They are not optional.
 
 ## Outside skills
 

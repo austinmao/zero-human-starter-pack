@@ -10,7 +10,7 @@ The page is pre-built in the Zero Human design: `dashboard/DASHBOARD.html` in th
 ## Setup (step A1f)
 1. Fetch `https://raw.githubusercontent.com/austinmao/zero-human-starter-pack/main/dashboard/DASHBOARD.html` word for word.
 2. Replace the whole JSON in the STATE block with this owner's data (schema below). Start from the template's own STATE: put in the owner's name and business, keep every step (A1 to A8, B1 to B6) as "todo" with A1 "doing", the team as "planned" (Chief of Staff "ready"), and empty connections, approvals, wins, activity, ideas and copy, numbers null.
-3. Show it as an interactive page (HTML artifact). Save the filled file as `dashboard.html` in your memory, and from A5 in the owner's Drive (folder "My team"), so it survives a workspace wipe.
+3. Show it as an interactive page (HTML artifact). Save the filled file as `dashboard.html` in your memory, and from A5 in the digital brain (folder "About me and the business"), so it survives a workspace wipe.
 
 ## Every update
 - Change only the STATE JSON. Keep every other character of the file identical, then show the page again. Never start a new design, add sections, change colours or fonts, or summarise the page in a table instead.

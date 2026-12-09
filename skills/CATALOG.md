@@ -13,6 +13,8 @@ The Factory installs skills; the owner never picks them. "Installed" skills go o
 | did-you-know | chief-of-staff |
 | voice-to-tasks | chief-of-staff |
 | chief-of-staff-routines | chief-of-staff |
+| pack-updates | chief-of-staff, factory |
+| bot-backup-files | every bot (Files runs the nightly helper) |
 | team-audit | factory |
 | esp-choice | the Growth pack bot that sends newsletters or sequences (Marketing), installed in step B3 |
 

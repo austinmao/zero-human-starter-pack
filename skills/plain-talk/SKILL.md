@@ -16,7 +16,7 @@ Bad: "Which email should clients reach you at?"
 Good: "So replies from your clients land in the right place: which email address do your clients write to? For example hello@yourbusiness.com. (Not the one for technical notices.)"
 
 ## Detail level
-The owner picks a talk style: "short", "context" (default) or "full". "short" keeps only what and how. "full" adds a sentence on what happens next. The owner can say "more detail" or "shorter" any time; the Chief of Staff saves the change and tells the other bots.
+The owner's comfort level (step A1d) sets the style: "self-serve" keeps only what and how; "coached" (default) adds the why; "hand-held" adds what happens next and offers to do the step in the bot's browser while the owner signs in. Every technical step offers two ways through, "I'll guide you" or "I'll do it in my browser while you sign in and approve", with the one that fits marked (recommended). The owner can say "more detail" or "shorter" any time; the Chief of Staff saves the change and tells the other bots.
 
 ## Step numbers
 During setup, every instruction starts with its step number from the dashboard, such as "A3c". Tell the owner once: "If you get stuck, post the step number in the Zero Human WhatsApp group."
