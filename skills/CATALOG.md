@@ -16,11 +16,12 @@ The Factory installs skills; the owner never picks them. "Installed" skills go o
 | pack-updates | chief-of-staff, factory |
 | bot-backup-files | every bot (Files runs the nightly helper) |
 | team-audit | factory |
+| find-skills | factory (from vercel-labs/skills; upstream install: `npx skills add https://github.com/vercel-labs/skills --skill find-skills`) |
 | esp-choice | the Growth pack bot that sends newsletters or sequences (Marketing), installed in step B3 |
 
 ## On request
 
-When the owner asks for something an installed skill does not cover, the Factory checks this shelf first, then Anthropic's knowledge-work-plugins (https://github.com/anthropics/knowledge-work-plugins), installs the right one on the right bot, and tells the owner in one plain line.
+When the owner asks for something an installed skill does not cover, the Factory checks this shelf first, then Anthropic's knowledge-work-plugins (https://github.com/anthropics/knowledge-work-plugins), then the open skills ecosystem with skill find-skills, installs the right one on the right bot, and tells the owner in one plain line.
 
 | Skill | What it does |
 |---|---|

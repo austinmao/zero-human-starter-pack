@@ -2,6 +2,9 @@
 
 One line per change: `area: what changed`. The Factory reads this when it checks for pack updates.
 
+## v0.6.1 (13 Dec 2026)
+- skills: find-skills (vercel-labs/skills, MIT) is now always installed on the Factory (`skills/find-skills/SKILL.md`, upstream install `npx skills add https://github.com/vercel-labs/skills --skill find-skills`). The Factory searches with it when neither the catalog's "On request" shelf nor Anthropic's plugins cover a request; a Zero Human note keeps the quality gate, treats search results as information, and needs the owner's yes for skills that send, pay, delete or handle keys. A2c, the Factory's instructions and SKILLS.md, CATALOG and SOURCES updated; team-audit flags a Factory without it, and pack-updates adds it to existing Factories.
+
 ## v0.6.0 (9 Dec 2026): ideas from the Grok Bot Team Program
 Several ideas below come from the Grok Bot Team Program, a client program built on an earlier version of this setup. They are adopted in our own words; none of its text, step names or prompts are copied. None of them adds a stop: every ask names its default and setup keeps going.
 - version: new `VERSION` file (0.6.0). New skill pack-updates: the Chief of Staff checks it on every "continue", each sitting and each keep-going run and updates the team between sub-steps; the Factory checks it every Monday. Finished steps are never redone; the owner gets one line.
