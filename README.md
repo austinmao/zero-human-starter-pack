@@ -10,10 +10,24 @@ You do not need to be technical. If you have used ChatGPT or Claude, you can do 
 |---|---|
 | Chief of Staff | Your first hire and the one bot you talk to. Runs setup, hands each request to the right bot, keeps your task list and your dashboard. |
 | Factory | Builds, updates and checks the other bots from the files in this pack. You never pick skills. |
-| Code | Writes and fixes files and small scripts, installs tools, backs your team up to GitHub (Part B). |
+| Code (engineering) | Your engineering bot. Writes files, scripts, web pages and small apps; installs Claude Code, Codex, Herdr and the engineering kit of skills; builds all front-end work with hallmark and runs gstack's design and engineering reviews and QA; backs your team up to GitHub (Part B). |
 | Communications | Email, WhatsApp and iMessage. Learns how you write, drafts in your voice, and is the only bot that sends, always after your OK. |
 | Calendar & Meetings | Reads your calendars, finds time, drafts invites, sets up video meetings. |
 | Files | Finds and organises files in Google Drive, Dropbox and similar. |
+
+Optional bots, added in Part B one pack at a time (`bots/TASKS.md` has the full list and which folders each combines):
+
+| Pack | Bot | Job |
+|---|---|---|
+| Growth | Marketing | Campaign plans and reports, and your email campaigns in Resend (written in React Email, designed with hallmark, sent only on your yes). Also social, SEO, analytics and newsletter. |
+| Growth | Sales | Call reminders, follow-up drafts, a simple pipeline log. |
+| Growth | Brand & Writing | Each brand's voice, facts and claims; turns your brand files into DESIGN.md; longer drafts and edits. |
+| Growth | Outreach | Media list, press, podcast and speaking pitches. |
+| Growth | Media Studio | Talks and decks, videos with a spend cap. |
+| Operations | Front Door | Answers from a help document, a brief before each client call. |
+| Operations | Back Office | Invoice checks, legal log, HR and records. Never moves money or signs. |
+| Operations | Events | Events from idea to debrief. |
+| Life (private) | Health, Journal & Learning, Money, Concierge, Friend | Personal bots whose data stays private and out of GitHub. |
 
 Bots are built **by role, not one per task**. Smaller jobs become skills on the bot that owns that area. Fewer bots means fewer bot-to-bot messages, which use up your allowance faster than anything else. Each bot's saved instructions stay under 12,000 characters, with longer procedures as skills.
 

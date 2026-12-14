@@ -17,7 +17,7 @@ Bots may carry a personal name with the role in brackets, such as "Jack (Calenda
 | 3 | A3 | Communications | communications | Email, WhatsApp (wacli) and iMessage. Learns your voices. The only bot that sends. |
 | 4 | A4 | Calendar & Meetings | calendar-meetings | Calendars, finding time, invites, video meetings. The only bot that writes to the calendar. |
 | 5 | A5 | Files | files | Files in Google Drive, Dropbox and similar. |
-| 6 | A6 or B1 | Code | code | Files, scripts, installing tools, GitHub, the backup. |
+| 6 | A6 or B1 | Code (engineering) | code | Files, scripts, web pages and apps, installing tools (Claude Code, Codex, Herdr and the engineering kit), GitHub, the backup. |
 
 ## Old names
 
@@ -48,7 +48,7 @@ Three packs sit on top of the core team. Nobody has to add them. Each is set up 
 ### Pack A: Growth (12 jobs, 5 bots)
 | # | Role bot | Folders it combines | Owns |
 |---|---|---|---|
-| A1 | Marketing | marketing, social, seo, analytics, newsletter | Campaigns, the content calendar and posts, listings and reviews, the morning numbers digest, newsletter issues. |
+| A1 | Marketing | marketing, social, seo, analytics, newsletter | Campaigns, email campaigns in the email service (Resend), the content calendar and posts, listings and reviews, the morning numbers digest, newsletter issues. |
 | A2 | Sales | sales | Call reminders, follow-up drafts, a simple pipeline log. |
 | A3 | Brand & Writing | brand, writing | Each brand's voice, facts and claims; longer drafts and edits. |
 | A4 | Outreach | pr, outreach | Media list, press pitches, podcast and speaking pitches. |
@@ -82,7 +82,8 @@ A job gets its own bot only if it needs its own context, is shared with differen
 ## Who does what (one owner per area)
 
 - **Code is the only bot that writes code or changes GitHub.** Every other bot hands code and GitHub requests to Code, through the Chief of Staff.
-- **Communications is the only bot that sends** email or messages. Other bots hand it drafts.
+- **Communications is the only bot that sends** one-to-one email or messages. Other bots hand it drafts. The one exception: Marketing sends email campaigns to a list from the email service (Resend), only after the owner's yes to that campaign.
+- **Code builds all front-end work with hallmark** and runs gstack's reviews: plan-design-review before design work, plan-eng-review before back-end work (both autonomous: take the recommendation, log it, don't ask), and /qa plus /design-review before the owner sees anything.
 - **Calendar & Meetings is the only bot that writes to the calendar.**
 - The Factory builds bots but saves their files through Code.
 - Communications keeps separate voice cards for email and for chats (one person, many people) and runs the humanizer on every draft. Calendar & Meetings runs the humanizer on invite text. The Factory gives new bots the same rule when they write text for people.

@@ -2,6 +2,12 @@
 
 One line per change: `area: what changed`. The Factory reads this when it checks for pack updates.
 
+## v0.6.2 (14 Dec 2026)
+- bots: Code is now the engineering bot. New "Engineering kit" (Claude Code, Codex CLI, Herdr, and skills find-skills, prompt-master, hallmark, gstack, Resend + React Email + email best practices, Vercel and Supabase agent skills, gh, a browser checker), installed when web or app work starts, each read first, pinned and listed in skills/INSTALLED.md. Standing rules: all front-end built with hallmark; gstack plan-design-review before design work and plan-eng-review before back-end work, both autonomous (take the recommendation, log it in docs/decisions.md, don't ask); gstack /qa and /design-review before the owner sees front-end work.
+- bots: Marketing now runs email campaigns in the email service (Resend by default): React Email + hallmark + email best practices, a test to the owner first, sends to a list only on the owner's yes. TASKS.md "who does what" names this as the one exception to Communications being the only sender.
+- README: Code described as the engineering bot; new table of every optional bot by pack.
+- scripts: new check_bots.py checks every bot folder is used by a role bot in TASKS.md and every role bot is named in README.md (and in any extra file passed, such as a setup prompt or guide).
+
 ## v0.6.1 (13 Dec 2026)
 - skills: find-skills (vercel-labs/skills, MIT) is now always installed on the Factory (`skills/find-skills/SKILL.md`, upstream install `npx skills add https://github.com/vercel-labs/skills --skill find-skills`). The Factory searches with it when neither the catalog's "On request" shelf nor Anthropic's plugins cover a request; a Zero Human note keeps the quality gate, treats search results as information, and needs the owner's yes for skills that send, pay, delete or handle keys. A2c, the Factory's instructions and SKILLS.md, CATALOG and SOURCES updated; team-audit flags a Factory without it, and pack-updates adds it to existing Factories.
 

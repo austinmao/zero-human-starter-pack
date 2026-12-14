@@ -13,4 +13,22 @@ Names checked in https://github.com/anthropics/knowledge-work-plugins on 25 Nov 
 | `engineering/documentation` | knowledge-work-plugins | Writes plain-English notes next to what the bot builds. |
 | `engineering/debug` | knowledge-work-plugins | Helps when a script fails. |
 
+## Engineering kit (installed when web or app work starts; see INSTRUCTIONS.md)
+
+Install with `npx skills add <source>` unless the source's README says otherwise. Read first, pin to the commit, list in `skills/INSTALLED.md`.
+
+| Skill | Source | Why |
+|---|---|---|
+| find-skills | https://github.com/vercel-labs/skills | Finds and adds a skill when a job needs one. |
+| prompt-master | https://github.com/nidhinjs/prompt-master | Writes strong prompts for any AI tool. |
+| hallmark | https://github.com/nutlope/hallmark | Front-end design that doesn't look AI-made. Used for all front-end work. |
+| gstack | https://github.com/garrytan/gstack | Garry Tan's workflows: plan-design-review and plan-eng-review (autonomous), /qa and /design-review on all front-end work. |
+| resend-skills, react-email, email-best-practices | https://github.com/resend | Sending, email templates, deliverability. |
+| agent-skills | https://github.com/vercel-labs/agent-skills | React and web best practices, deploying to Vercel. |
+| agent-skills | https://github.com/supabase/agent-skills | Supabase and Postgres best practices, row level security. |
+| gh | https://github.com/cli/cli | The official GitHub CLI skill. |
+| a browser checker | most-installed official Playwright skill, found with find-skills | Screenshots for QA and design review. |
+
+Tools on the same machine: Claude Code, the Codex CLI and Herdr (https://herdr.dev).
+
 If your platform cannot install a skill, skip it.
