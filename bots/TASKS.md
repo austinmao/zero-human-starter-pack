@@ -92,6 +92,8 @@ A job gets its own bot only if it needs its own context, is shared with differen
 - **Operations (Pack B)** bots prepare and check. They never move money, sign, file or delete. Back Office reviews health, results and legal claims for the other bots.
 - **Life (Pack C)** bots keep their own data private (see above). They are never saved to GitHub or the daily backup.
 
+Who may use which app, and the one list of owners: `bots/CONNECTORS.md`. Routing lines for the Chief of Staff: `bots/ROSTER.md`, tested with `bots/ROUTING-TESTS.md`.
+
 ## Status values
 
 `todo` > `drafted` (text fetched and filled in) > `created` (saved in Grok Bot) > `verified` (check-back prompt matched it).

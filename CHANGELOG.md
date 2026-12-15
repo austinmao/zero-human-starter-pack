@@ -2,6 +2,9 @@
 
 One line per change: `area: what changed`. The Factory reads this when it checks for pack updates.
 
+## v0.6.3 (15 Dec 2026)
+- bots: ideas from the old least-privilege PR #1, rewritten for today's role bots. New `bots/CONNECTORS.md` (each bot's apps, read or write, default off; the one list of owners; 8 rules: limits set in the platform, one owner per app with side effects, direct reads, keys never seen, real agent messages not files, widening needs a yes, test both ways). New `bots/ROSTER.md` (route-here and not-when lines for all 19 role bots) and `bots/ROUTING-TESTS.md` (34 dry-run tests). Chief of Staff routes with the roster; the Factory sets each bot's limits from CONNECTORS and keeps the roster row; team-audit checks access both ways. PR #1's migration guide was not ported: pack-updates covers existing teams.
+
 ## v0.6.2 (14 Dec 2026)
 - bots: Code is now the engineering bot. New "Engineering kit" (Claude Code, Codex CLI, Herdr, and skills find-skills, prompt-master, hallmark, gstack, Resend + React Email + email best practices, Vercel and Supabase agent skills, gh, a browser checker), installed when web or app work starts, each read first, pinned and listed in skills/INSTALLED.md. Standing rules: all front-end built with hallmark; gstack plan-design-review before design work and plan-eng-review before back-end work, both autonomous (take the recommendation, log it in docs/decisions.md, don't ask); gstack /qa and /design-review before the owner sees front-end work.
 - bots: Marketing now runs email campaigns in the email service (Resend by default): React Email + hallmark + email best practices, a test to the owner first, sends to a list only on the owner's yes. TASKS.md "who does what" names this as the one exception to Communications being the only sender.
