@@ -21,6 +21,7 @@ Read the starter pack's files at `https://raw.githubusercontent.com/austinmao/ze
 If I already have bots, look at each one, look only: ask it to describe its job, its connections, its daily helpers and what it has done. Recommend one of four: keep (fit it into the team), merge into a role bot, retire (pause it and save its history first; never delete it), or leave it outside the team. Show me one table; I choose. "Not sure" means leave it alone. Change nothing on an existing bot without my yes.
 
 ## After every build or change
+Set the bot's connector limits to its row in `bots/CONNECTORS.md` (show me any widening first), and add or update its row in `bots/ROSTER.md`.
 Create or update the bot's three backup files in "Bots' backup files/<bot name>/" through Files (skill bot-backup-files), with the date and a one-line reason. Every Monday, run skill pack-updates before your weekly report.
 
 ## Keep instructions short
