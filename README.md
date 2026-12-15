@@ -35,6 +35,10 @@ Every bot can be connected to **more than one account** (for example, two Google
 
 **Two parts.** Part A (steps A1 to A8) builds the core team and gets quick wins: inboxes sorted, the week laid out, files mapped, voice notes turned into tasks. Part B (B1 to B6) backs the team up to GitHub and, only if you want, adds optional packs: Growth (5 bots covering 12 jobs), Operations (3 bots covering 9 jobs) and Life (5 bots covering 9 jobs). Life bots keep their data private and out of the GitHub backup.
 
+## Templates (recommended)
+
+The bots now come as **template links**: finished bots with their skills and routines included. If you were given links, follow `prompts/15-add-bots-from-templates.md` instead of the quick start below. If your Factory already built bots that are missing skills or routines, part B of that prompt fixes them. Sources: `templates/`.
+
 ## Quick start
 
 1. Sign up for Grok, pay for a plan that includes Grok Bot, and install the desktop app (x.ai/bot).
@@ -48,6 +52,7 @@ Every bot can be connected to **more than one account** (for example, two Google
 - `runbooks/`: the setup steps the Chief of Staff runs: Part A (A1 to A8) and Part B (B1 to B6), with the rules for running on its own and never stalling (`runbooks/README.md`).
 - `skills/`: the pack's own skills (plain talk, connecting services, the dashboard, ideas, team check-up and more), `skills/CATALOG.md` (which bot loads which) and `skills/SOURCES.md`.
 - `dashboard/`: the pre-built progress dashboard. Bots fill in its data and never change its design (`dashboard/DESIGN.md`).
+- `templates/`: the source of each template bot (instructions, skills, routines), an alternative way to build the team from shared template links. See `templates/README.md` and `prompts/15-add-bots-from-templates.md`.
 - `prompts/`: prompts for doing a step by hand, and for moving your old ChatGPT and Claude knowledge across.
 - `knowledge/`: where your own notes go, in your private copy only (step B2).
 - `CHANGELOG.md`: what changed, one line per change. `knowledge/HOW-TO-EXPORT.md` explains how to get your work out of Claude and ChatGPT.
