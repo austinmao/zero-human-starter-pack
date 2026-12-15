@@ -7,6 +7,7 @@ One line per change: `area: what changed`. The Factory reads this when it checks
 - bots: Marketing now runs email campaigns in the email service (Resend by default): React Email + hallmark + email best practices, a test to the owner first, sends to a list only on the owner's yes. TASKS.md "who does what" names this as the one exception to Communications being the only sender.
 - README: Code described as the engineering bot; new table of every optional bot by pack.
 - bots: Code's kit adds a design-system set (hue, extract-design-system, anthropics design-system) so each brand gets a full design system (tokens, components, light and dark) before its first page.
+- bots: Code adds ui-ux-pro-max (that skill only) as a UX checklist in QA; it never overrides DESIGN.md.
 - scripts: new check_bots.py checks every bot folder is used by a role bot in TASKS.md and every role bot is named in README.md (and in any extra file passed, such as a setup prompt or guide).
 
 ## v0.6.1 (13 Dec 2026)

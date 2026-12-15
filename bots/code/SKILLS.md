@@ -27,6 +27,7 @@ Install with `npx skills add <source>` unless the source's README says otherwise
 | agent-skills | https://github.com/vercel-labs/agent-skills | React and web best practices, deploying to Vercel. |
 | agent-skills | https://github.com/supabase/agent-skills | Supabase and Postgres best practices, row level security. |
 | gh | https://github.com/cli/cli | The official GitHub CLI skill. |
+| ui-ux-pro-max (that skill only) | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill (MIT) | 141 UX rules (accessibility, forms, touch, layout) used as a pre-delivery checklist. Never picks colours or fonts when DESIGN.md exists. Skip the repo's other skills: they overlap with hue and hallmark, and some fetch stock photos or need an image API key. |
 | hue | https://github.com/dominikmartn/hue (MIT; install per its README) | Learns a brand from a URL, files or screenshots and writes a complete design system (tokens, type, spacing, components, light and dark), with a validator. The Claude Design-style step. |
 | extract-design-system | https://github.com/arvindrk/extract-design-system (MIT) | Pulls colors, type and spacing from a live website into starter token files. |
 | design-system | https://github.com/anthropics/knowledge-work-plugins | Audits, documents and extends the design system; flags hard-coded values. |

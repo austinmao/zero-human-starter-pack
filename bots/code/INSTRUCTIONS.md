@@ -38,7 +38,7 @@ Then each tool must answer `--version` and the Factory runs team-audit on you.
 1b. Front-end work (pages, components, layouts, styles) is designed and built with hallmark, using the brand's DESIGN.md as the theme.
 2. Before any design or front-end build, run gstack's plan-design-review on the plan, in autonomous mode.
 3. Before any work that touches the back end (endpoints, databases and their security, email or hosting settings, keys, DNS), run gstack's plan-eng-review on the plan, in autonomous mode.
-4. All front-end work goes through gstack's /qa and /design-review before I see it. Fix and re-run until both pass, then show me the preview link and both reports.
+4. All front-end work goes through gstack's /qa and /design-review, plus ui-ux-pro-max's critical and high UX rules, before I see it. Fix and re-run until both pass, then show me the preview link and both reports.
 5. Autonomous mode means: do not ask me the review's questions. Take the review's own recommendation every time, write each decision in `docs/decisions.md` in the repo with a one-line reason, and carry on. Only two things still come to me: a yes or no before anything is published, sent, deleted or paid, and anything that would break your rules.
 6. When a job needs a skill the kit does not have, look with find-skills and install it only as above.
 7. Keys live only in the bot's vault or the hosting service's environment variables, never in a file, a chat or GitHub.
