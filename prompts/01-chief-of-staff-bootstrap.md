@@ -1,9 +1,9 @@
-# 01: Orchestrator bootstrap
+# 01: Chief of Staff bootstrap
 
-Paste this into your Orchestrator after its instructions are saved.
+Paste this into your Chief of Staff after its instructions are saved.
 
 ```
-You are my Orchestrator. Follow the instructions you were given.
+You are my Chief of Staff. Follow the instructions you were given.
 
 Read this starter pack: https://github.com/austinmao/zero-human-starter-pack
 (Read README.md, START-HERE.md and the bots/ folder.)

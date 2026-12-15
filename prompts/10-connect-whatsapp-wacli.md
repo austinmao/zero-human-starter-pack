@@ -1,6 +1,6 @@
 # 10: Connect WhatsApp with wacli (QR code)
 
-**The Orchestrator walks you through this during setup.** Read on only if you want to do it by hand.
+**The Chief of Staff walks you through this during setup.** Read on only if you want to do it by hand.
 
 `wacli` is a command-line tool that links to your WhatsApp as a **linked device**, the same way WhatsApp Web does. You pair it once by scanning a QR code with your phone. After that the Communications bot can read and search your chats, and send with your approval.
 
@@ -30,7 +30,7 @@ Start with **B**. In a live workshop, one attendee on a non-Mac computer saw the
 
 ## Route B: on the Bot's computer
 
-1. Ask the Orchestrator: "Ask the Code bot to install wacli on your computer from https://github.com/openclaw/wacli/releases/latest and tell me when it is tested." Code installs it. You do not.
+1. Ask the Chief of Staff: "Ask the Code bot to install wacli on your computer from https://github.com/openclaw/wacli/releases/latest and tell me when it is tested." Code installs it. You do not.
 2. In Grok Bot, open the Messaging chat and ask it to run `wacli auth`. Open the **computer** from the conversation to watch the screen.
 3. When the QR code appears, scan it from your phone as in step 5 above. If you are asked for anything else, use **take over** in the computer view. Do not type secrets into the chat.
 

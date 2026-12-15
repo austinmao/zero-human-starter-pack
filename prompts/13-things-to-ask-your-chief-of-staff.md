@@ -1,9 +1,9 @@
-# 13: Things to ask your Orchestrator
+# 13: Things to ask your Chief of Staff
 
-The last step is yours. Pick one line below, paste it into your Orchestrator's chat, and watch what it does. These are written the way a person talks. You do not need clever wording.
+The last step is yours. Pick one line below, paste it into your Chief of Staff's chat, and watch what it does. These are written the way a person talks. You do not need clever wording.
 
 What to watch for:
-- The Orchestrator says **which bot** it hands the job to (Communications, Calendar & Meetings, Files and so on).
+- The Chief of Staff says **which bot** it hands the job to (Communications, Calendar & Meetings, Files and so on).
 - It reads first and **asks before it sends, deletes, unsubscribes or saves anything**.
 - After any request, you can ask: **Which bots did you use, and what did each one do?**
 
