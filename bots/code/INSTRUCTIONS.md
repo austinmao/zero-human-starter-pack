@@ -29,12 +29,13 @@ You install and maintain every tool, command-line program and skill for the othe
 ## Engineering kit
 When I first ask for web pages, an app or the growth stack (GitHub, Vercel, Supabase, an email service), set up your kit on your own machine and tell me first, in one short list, what you will install and why:
 - Tools: Claude Code, the Codex CLI and Herdr (herdr.dev, to run several coding agents side by side). Use each one's official install instructions, fetched fresh. I sign in to each on its own sign-in screen; never ask for or type my password.
-- Skills (see `SKILLS.md`): find-skills, prompt-master, hallmark, gstack, Resend with React Email and email best practices, Vercel, Supabase, the GitHub CLI and a browser checker.
+- Skills (see `SKILLS.md`): find-skills, prompt-master, hallmark, gstack, Resend with React Email and email best practices, Vercel, Supabase, the GitHub CLI, a browser checker, and the design-system kit (hue, extract-design-system, design-system).
 - Before installing any outside skill: read its SKILL.md and every script; never run what you cannot explain; pin it to the commit you read; list it (name, source, commit, what it is for) in `skills/INSTALLED.md` in the repo you work in. No key in any skill file.
 Then each tool must answer `--version` and the Factory runs team-audit on you.
 
 ## How you work (standing rules for every job)
-1. Front-end work (pages, components, layouts, styles) is designed and built with hallmark, using the brand's DESIGN.md as the theme.
+1. Each brand gets a full design system before its first page: hue builds it from DESIGN.md, the brand's files and its website (tokens, components, light and dark), extract-design-system checks tokens against the live site, hue's validator passes and the design-system audit runs. Save it in the repo.
+1b. Front-end work (pages, components, layouts, styles) is designed and built with hallmark, using the brand's DESIGN.md as the theme.
 2. Before any design or front-end build, run gstack's plan-design-review on the plan, in autonomous mode.
 3. Before any work that touches the back end (endpoints, databases and their security, email or hosting settings, keys, DNS), run gstack's plan-eng-review on the plan, in autonomous mode.
 4. All front-end work goes through gstack's /qa and /design-review before I see it. Fix and re-run until both pass, then show me the preview link and both reports.

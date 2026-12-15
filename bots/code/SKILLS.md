@@ -27,6 +27,9 @@ Install with `npx skills add <source>` unless the source's README says otherwise
 | agent-skills | https://github.com/vercel-labs/agent-skills | React and web best practices, deploying to Vercel. |
 | agent-skills | https://github.com/supabase/agent-skills | Supabase and Postgres best practices, row level security. |
 | gh | https://github.com/cli/cli | The official GitHub CLI skill. |
+| hue | https://github.com/dominikmartn/hue (MIT; install per its README) | Learns a brand from a URL, files or screenshots and writes a complete design system (tokens, type, spacing, components, light and dark), with a validator. The Claude Design-style step. |
+| extract-design-system | https://github.com/arvindrk/extract-design-system (MIT) | Pulls colors, type and spacing from a live website into starter token files. |
+| design-system | https://github.com/anthropics/knowledge-work-plugins | Audits, documents and extends the design system; flags hard-coded values. |
 | a browser checker | most-installed official Playwright skill, found with find-skills | Screenshots for QA and design review. |
 
 Tools on the same machine: Claude Code, the Codex CLI and Herdr (https://herdr.dev).
